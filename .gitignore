@@ -1,0 +1,23 @@
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+.nb-gradle/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Data files (Persistence)
+*.dat
+*.ser
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
